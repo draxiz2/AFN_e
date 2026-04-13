@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defesa LLM: AFN-&epsilon; na Detec&ccedil;&atilde;o de Prompt Injection</title>
+    
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cyber: {
+                            dark: '#010a05', // very dark green (almost black)
+                            neon: '#10b981', // technological green
+                            purple: '#059669', // deeper accent green
+                            green: '#34d399',
+                            red: '#ef4444'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['Fira Code', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Prism.js for syntax highlighting -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Mermaid.js -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.5.0/dist/mermaid.min.js"></script>
+
+    <!-- Content Security Policy (Basic) -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' https: data:; font-src 'self' https: data:;">
+</head>
+<body class="bg-cyber-dark text-gray-200 font-sans antialiased overflow-x-hidden selection:bg-cyber-neon selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-cyber-dark/80 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#" class="flex items-center gap-2 group">
+                        <i class="fa-solid fa-shield-halved text-cyber-neon text-2xl group-hover:text-cyber-purple transition-colors"></i>
+                        <span class="font-bold text-xl tracking-tight text-white">NFA-&epsilon; <span class="text-cyber-neon text-sm uppercase">Shield</span></span>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-6">
+                        <a href="#teoria" class="hover:text-white text-gray-300 px-3 py-2 rounded-md text-sm font-medium transition-colors">Fundamentos</a>
+                        <a href="#diagramas" class="hover:text-white text-gray-300 px-3 py-2 rounded-md text-sm font-medium transition-colors">Visualiza&ccedil;&otilde;es</a>
+                        <a href="#demo" class="hover:text-white text-gray-300 px-3 py-2 rounded-md text-sm font-medium transition-colors">Prot&oacute;tipo</a>
+                        <a href="#analise" class="hover:text-white text-gray-300 px-3 py-2 rounded-md text-sm font-medium transition-colors">Resultados</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Application root -->
+    <main id="app-root"></main>
+
+    <!-- Chatbot Container -->
+    <div id="chatbot-root"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.5/marked.min.js"></script> <!-- For rendering markdown in chat -->
+    
+    <!-- ES Modules -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
